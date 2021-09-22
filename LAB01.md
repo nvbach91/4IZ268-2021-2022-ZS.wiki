@@ -1,4 +1,4 @@
-# 4IZ268 2020/2021 ZS
+# 4IZ268-2021-2022-ZS Organizační info
 
 ## Obsah
 - Organizační věci - konzultace, docházka, materiály
