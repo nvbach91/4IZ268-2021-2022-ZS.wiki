@@ -10,7 +10,7 @@
   - `git clone https://<USERNAME>@github.com/nvbach91/4IZ268-2021-2022-ZS.git` 
 - Vytvořte si svou branch s názvem `student-<XNAME>` pomocí příkazu
   - `git checkout -b student-<XNAME>`
-- Vytvořte si složku `sp2` (`sp1`) a vložte ji do složky `/www/<XNAME>/`
+- Vytvořte si složku `sp2` a vložte ji do složky `/www/<XNAME>/`
 
 ## Odevzdání
 - Do složky `sp2` vložte svou práci
