@@ -1,9 +1,8 @@
 - V návodu se vyskytují placeholdery:
   - `XNAME` nahraďte svým školním `xname`
-  - návod platí pro obě SP - `sp1` a `sp2`
 
 ## Postup
-- Vytvořte si strukturu složek `./www/XNAME/sp2` a zdrojové kódy projektu mějte ve složce `sp2` (`sp1`)
+- Vytvořte si strukturu složek `./www/XNAME/sp2` a zdrojové kódy projektu mějte ve složce `sp2`
   - složku `sp2` budete nahrávat na server `eso.vse.cz`, tak aby Vaše práce byla dostupná jako http://eso.vse.cz/~xname/sp2, 
   - složku `www` budete nahrávat do Pull Requestu
   - v projektu nesmí být nevektorové okrázky - používejte odkazy na externí obrázky nebo z API
