@@ -1,5 +1,5 @@
 ## Pokyny k SP1
-  - Formulář pro návrh SP1 https://forms.gle/XD9JJ1mhzZkkYpoVA - deadline **Neděle 01.11.2020 23:59:59**
+  - Formulář pro návrh SP1 https://forms.gle/YutkV5zQqxaLSsE4A - deadline **Neděle 01.11.2020 23:59:59**
   - Ostrý deadline pro odevzdání hotové semestrálky: **Neděle 22.11.2020 23:59:59**
   - Hodnocení průběžně do **Neděle 29.11.2020**, v pořadí odevzdání first-in-first-out
   - Opravy do: **Neděle 13.12.2020 23:59:59**
