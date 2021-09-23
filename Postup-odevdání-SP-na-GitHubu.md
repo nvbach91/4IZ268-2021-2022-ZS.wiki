@@ -16,8 +16,8 @@
 
 - Přetáhněte celou složku `www` na nahrávací plochu
 - Ověřte si, že všechy potřebné soubory se nahrály ve struktuře: 
-  - `./www/XNAME/sp2/file1.js`
-  - `./www/XNAME/sp2/file2.js` 
+  - `./www/XNAME/sp2/file1.html`
+  - `./www/XNAME/sp2/file2.html` 
   - **Nesmíte nahrávat soubory mimo složky `./www/XNAME/sp2/`!!! Jinak bude Pull Request automaticky zamítnut a SP2 nebude odevzdán**
 - Do `Commit change message` doplňte `XNAME-sp2`
 - Do description doplňte odkaz na Vaši aplikaci (na serveru eso)
