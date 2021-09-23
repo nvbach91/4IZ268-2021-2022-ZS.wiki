@@ -5,7 +5,7 @@
   - Opravy do: **Neděle 12.12.2021 23:59:59**
   - Web musí být online pod odkazem https://eso.vse.cz/~xname/sp1/
   - Veškerý kód (HTML i CSS) musí být formátován a zvalidován před odevzdáním, jinak **minus 10 bodů**
-  - Odkazy ke všem souborům vypište do vyhrazeného vlákna v [Issues (SP1)](https://github.com/nvbach91/4IZ268-2021-2022-ZS/issues)
+  - **Odevzdání**: Odkazy ke všem souborům vypište do vyhrazeného vlákna v [Issues (SP1)](https://github.com/nvbach91/4IZ268-2021-2022-ZS/issues)
   - Pokud máte zájem pracovat na opravách a získat dodatečné body, založte si novou Issue s názvem **xname-sp1** a napište tam odkazy na novou verzi webu + co jste (ne)opravili, případně proč a jiné nejasnosti
   - Hlavní požadavky viz http://4iz268.github.io/zakonceni/stranky/
   - Kritéria hodnocení viz obrázek:
