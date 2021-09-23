@@ -1,8 +1,9 @@
 - V návodu se vyskytují placeholdery:
   - `XNAME` nahraďte svým školním `xname`
+  - návod platí pro obě SP - `sp1` a `sp2`
 
 ## Postup
-- Vytvořte si strukturu složek `./www/XNAME/sp2` a zdrojové kódy projektu mějte ve složce `sp2`
+- Vytvořte si strukturu složek `./www/XNAME/sp2` a zdrojové kódy projektu mějte ve složce `sp2` (`sp1`)
   - složku `sp2` budete nahrávat na server `eso.vse.cz`, tak aby Vaše práce byla dostupná jako http://eso.vse.cz/~xname/sp2, 
   - složku `www` budete nahrávat do Pull Requestu
   - v projektu nesmí být nevektorové okrázky - používejte odkazy na externí obrázky nebo z API
@@ -31,7 +32,7 @@
 - Dále klikněte na `Create pull request`
 - Zkontrolujte svůj Pull Request XNAME-sp2
 - Poté bude práce řádně odevzdána a již nemusíte vyučujícího oznamovat. 
-- Veškeré komunikace týkající se SP2 mezi vyučujícím a studentem budou probíhat v rámci tohoto Pull Requestu - žádné emaily nepište.
+- Veškeré komunikace týkající se SP mezi vyučujícím a studentem budou probíhat v rámci tohoto Pull Requestu - žádné emaily nepište.
 
 ## Průběh opravy 
 - Vyučující bude psát komentáře přímo do zdrojového kódu v rámci Pull Requestu
@@ -40,7 +41,7 @@
 ## Pokračování ve vývoji a odevzdání dalších verzí nebo oprav
 - Další změny ve Vašem projektu je potřeba odevzdat stejným způsobem, ale už si nebudete vytvářet nové branche (na začátku), a budete nahrávat nové verze práce přímo do Vámi vytvořené branche. 
 - **Postup**: Na domovské stránce repozitáře si vyberete svoou branch a nahrajete si novou verzi práce kliknutím na `Upload files`
-- Ověřte si, že všechy potřebné soubory se nahrály ve struktuře `./www/XNAME/sp2/file1.js`, 
+- Ověřte si, že všechy potřebné soubory se nahrály ve struktuře `./www/XNAME/sp2/file1.html`, 
 
 ![image](https://user-images.githubusercontent.com/20724910/101986758-32ca2d80-3c90-11eb-8bde-b175b51ee49f.png)
 
