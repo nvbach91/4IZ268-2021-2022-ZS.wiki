@@ -1,7 +1,7 @@
 ## Pokyny k SP1
-  - Formulář pro návrh SP1 https://forms.gle/YutkV5zQqxaLSsE4A - deadline **Neděle 07.11.2021 23:59:59**
+  - Formulář pro návrh SP1 https://forms.gle/YutkV5zQqxaLSsE4A - deadline **Neděle 31.10.2021 23:59:59**
   - Ostrý deadline pro odevzdání hotové semestrálky: **Neděle 21.11.2021 23:59:59**
-  - Hodnocení průběžně do **Neděle 29.11.2020**, v pořadí odevzdání first-in-first-out
+  - Hodnocení průběžně do **Neděle 28.11.2021**, v pořadí odevzdání first-in-first-out
   - Opravy do: **Neděle 12.12.2021 23:59:59**
   - Web musí být online pod odkazem https://eso.vse.cz/~xname/sp1/
   - Veškerý kód (HTML i CSS) musí být formátován a zvalidován před odevzdáním, jinak **minus 10 bodů**
