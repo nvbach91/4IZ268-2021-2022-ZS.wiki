@@ -264,13 +264,13 @@ Jak psát webové stránky pomocí HTML5
 
 
 ## Domácí úkol
-- Termín odevzdání **Čt 30.10.2021 23:59:59** 
-- ~~nahrát na server eso.vse.cz tak, aby byly dostupné pod odkazy~~
-  - ~~https://eso.vse.cz/~xname/cv02/~~
-  - ~~https://eso.vse.cz/~xname/cv02/cheatsheet/~~
-  - ~~https://eso.vse.cz/~xname/cv02/blog/~~
-  - ~~https://eso.vse.cz/~xname/cv02/resume/~~
-- zazipovat a poslat na email nguv03@vse.cz, do předmětu napsat: **4IZ268 Domácí úkol** ~~včetně uvedení odkazů na váš web~~
+- Termín odevzdání **Čt 30.09.2021 23:59:59** 
+- nahrát na server eso.vse.cz tak, aby byly dostupné pod odkazy
+  - https://eso.vse.cz/~xname/cv02/
+  - https://eso.vse.cz/~xname/cv02/cheatsheet/
+  - https://eso.vse.cz/~xname/cv02/blog/
+  - https://eso.vse.cz/~xname/cv02/resume/
+- vypsat odkazy na tyto stránky do https://github.com/nvbach91/4IZ268-2021-2022-ZS/issues/6 ~~zazipovat a poslat na email nguv03@vse.cz, do předmětu napsat: **4IZ268 Domácí úkol** včetně uvedení odkazů na váš web~~
 - používejte pouze HTML5, bez CSS, bez JS!
 
 ### Napište HTML5 tahák v souboru **/cheatsheet/index.html**
