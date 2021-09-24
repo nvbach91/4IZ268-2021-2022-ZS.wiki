@@ -264,7 +264,7 @@ Jak psát webové stránky pomocí HTML5
 
 
 ## Domácí úkol
-- Termín odevzdání **Čt 08.10.2020 23:59:59** 
+- Termín odevzdání **Čt 30.10.2021 23:59:59** 
 - ~~nahrát na server eso.vse.cz tak, aby byly dostupné pod odkazy~~
   - ~~https://eso.vse.cz/~xname/cv02/~~
   - ~~https://eso.vse.cz/~xname/cv02/cheatsheet/~~
