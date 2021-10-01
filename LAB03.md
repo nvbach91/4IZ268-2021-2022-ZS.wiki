@@ -245,10 +245,11 @@ cv03
 ## Domácí úkol
 - Úkoly z předchozího cvičení opravte podle zjištěných chyb (seznam chyb nahoře) a nechte zvalidovat pomocí VSCode Pluginu 
   - Návod [zde](https://github.com/nvbach91/4IZ268-2021-2022-ZS/wiki/Automatick%C3%A1-kontrola-chyb-p%C5%99i-psan%C3%AD-HTML-ve-VSCode)
+  - validátor https://validator.w3.org
 - Úkoly nahrajte na server eso tak, aby byly dostupné pod odkazy:
   - https://eso.vse.cz/~xname/cv03/index.html
   - https://eso.vse.cz/~xname/cv03/cheatsheet.html
   - https://eso.vse.cz/~xname/cv03/blog.html
   - https://eso.vse.cz/~xname/cv03/resume.html
-- Tyto odkazy napište do https://github.com/nvbach91/4IZ268-2021-2022-ZS/issues/2
-- Termín odevzdání Čt 15.10.2020 23:59:59
+- Tyto odkazy napište do https://github.com/nvbach91/4IZ268-2021-2022-ZS/issues/9
+- Termín odevzdání Čt 07.10.2021 23:59:59
