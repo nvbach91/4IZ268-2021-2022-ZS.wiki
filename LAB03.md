@@ -247,10 +247,10 @@ cv03
   - Návod [zde](https://github.com/nvbach91/4IZ268-2021-2022-ZS/wiki/Automatick%C3%A1-kontrola-chyb-p%C5%99i-psan%C3%AD-HTML-ve-VSCode)
   - validátor https://validator.w3.org
 - Úkoly nahrajte na server eso tak, aby byly dostupné pod odkazy:
-  - https://eso.vse.cz/~xname/cv03/index.html
-  - https://eso.vse.cz/~xname/cv03/cheatsheet.html
-  - https://eso.vse.cz/~xname/cv03/blog.html
-  - https://eso.vse.cz/~xname/cv03/resume.html
+  - https://eso.vse.cz/~xname/cv03/
+  - https://eso.vse.cz/~xname/cv03/cheatsheet/
+  - https://eso.vse.cz/~xname/cv03/blog/
+  - https://eso.vse.cz/~xname/cv03/resume/
 - Všechny stránky nechte zvalidovat a vytvořte odkazy na tyto validace
 
 ![image](https://user-images.githubusercontent.com/20724910/135747967-ed850eaf-6415-4566-95ef-e83fe9586d0c.png)
