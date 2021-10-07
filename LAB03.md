@@ -255,5 +255,5 @@ cv03
 
 ![image](https://user-images.githubusercontent.com/20724910/135747967-ed850eaf-6415-4566-95ef-e83fe9586d0c.png)
 
-- Tyto odkazy napište do https://github.com/nvbach91/4IZ268-2021-2022-ZS/issues/9
+- Tyto odkazy napište do vláka https://github.com/nvbach91/4IZ268-2021-2022-ZS/issues/
 - Termín odevzdání Čt 07.10.2021 23:59:59
