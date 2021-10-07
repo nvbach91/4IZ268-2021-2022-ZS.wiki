@@ -143,12 +143,11 @@ selektor {
 - používejte pouze **HTML5** a **externí CSS**, bez JS!
 
 ### Zadání domácího úkolu
-- přesuňte úkol z cvičení 3 do složky `cv03` na serveru eso
-- nastylujte následující HTML dokument tak, aby byly splněny všechny dílčí požadavky, které jsou v něm uvedené + používejte `class` selektory a kombinujte je, kde to dává smysl.
+- nastylujte následující HTML dokument tak, aby byly splněny všechny dílčí požadavky, které jsou v něm uvedené, používejte `class` selektory a kombinujte je, kde to dává smysl.
   - HTML dokument: https://github.com/nvbach91/4IZ268-2021-2022-ZS/blob/master/www/nguv03/cv04x/task/index.html
   - náhled řešení: https://github.com/nvbach91/4IZ268-2021-2022-ZS/blob/master/www/nguv03/cv04x/task/solution.png
-- nahrát na server eso.vse.cz tak, aby byl dostupný jako https://eso.vse.cz/~xname/cv04/hw04/ <-- pozor bez `.html`
-- Odkaz napište do k tomu vyhrazehéno vlákna v Issues
+- nahrát úkol na server eso.vse.cz tak, aby byl dostupný jako https://eso.vse.cz/~xname/cv04/
+- odkaz na tuto stránku napište do k tomu vyhrazehéno vlákna v Issues https://github.com/nvbach91/4IZ268-2021-2022-ZS/issues
 
 ## Pokračování příště:
 - transition, 
