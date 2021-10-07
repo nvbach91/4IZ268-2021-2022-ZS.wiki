@@ -3,7 +3,6 @@
 ## Obsah
 - GitHub usernames
 - Doplnění cv03
-- Domácí úkoly - oprava
 - CSS - kaskádové styly
 - Syntaxe CSS pravidel
 - Jak aplikovat styly do HTML dokumentu
