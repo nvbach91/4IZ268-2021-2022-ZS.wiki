@@ -126,7 +126,7 @@ selektor {
 
 ## Cvičení
 - Vyzkoušejte uvedené CSS vlastnosti na následujícím HTML dokumentu
-  - https://github.com/nvbach91/4IZ268-2021-2022-ZS/blob/master/www/nguv03/cv04x/pokemons.html
+  - https://github.com/nvbach91/4IZ268-2021-2022-ZS/blob/master/www/nguv03/cv04x/pokemons/index.html
   - Barva textu (color)
   - Typ a velikost písma (font-family, font-weight, font-style, font-size, ...)
   - Odřádkování (line-height)
@@ -139,14 +139,14 @@ selektor {
   - Stavy elementů: visited, hover, focus, ...
 
 ## Domácí úkol
-- Termín odevzdání Čt 22.10.2020 23:59:59
-- používejte pouze **HTML5** a **external CSS**, bez JS!
+- Termín odevzdání Čt 14.10.2020 23:59:59
+- používejte pouze **HTML5** a **externí CSS**, bez JS!
 
 ### Zadání domácího úkolu
 - přesuňte úkol z cvičení 3 do složky `cv03` na serveru eso
 - nastylujte následující HTML dokument tak, aby byly splněny všechny dílčí požadavky, které jsou v něm uvedené + používejte `class` selektory a kombinujte je, kde to dává smysl.
-  - HTML dokument: https://github.com/nvbach91/4IZ268-2021-2022-ZS/blob/master/www/nguv03/cv04x/task.html
-  - náhled řešení: https://github.com/nvbach91/4IZ268-2021-2022-ZS/blob/master/www/nguv03/cv04x/solution.png
+  - HTML dokument: https://github.com/nvbach91/4IZ268-2021-2022-ZS/blob/master/www/nguv03/cv04x/task/index.html
+  - náhled řešení: https://github.com/nvbach91/4IZ268-2021-2022-ZS/blob/master/www/nguv03/cv04x/task/solution.png
 - nahrát na server eso.vse.cz tak, aby byl dostupný jako https://eso.vse.cz/~xname/cv04/hw04/ <-- pozor bez `.html`
 - Odkaz napište do k tomu vyhrazehéno vlákna v Issues
 
