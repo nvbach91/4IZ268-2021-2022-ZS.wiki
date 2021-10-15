@@ -158,7 +158,7 @@
 - Vypracovaný úkol nahrajte na server eso aby stránky byly dostupné přes následující odkazy (doplňte tam svůj xname) + zapište je do k tomu vyhrazeného vlákna v Issues:
   - https://eso.vse.cz/~xname/cv05/homework/task-grid.html
   - https://eso.vse.cz/~xname/cv05/homework/task-page-layout.html
-- Termín do **29.10.2020 23:59:59**
+- Termín do **21.10.2020 23:59:59**
 
 ## Zadání SP1
 - pomalu se začněte věnovat návrhu semestrální práce. termín je do **01.11.2020**
