@@ -153,7 +153,7 @@
   - [Blog layout wide](https://github.com/nvbach91/4IZ268-2021-2022-ZS/blob/master/www/nguv03/cv05x/layouts/screenshots/page-layout.png?raw=true)
   - [Blog layout narrow](https://github.com/nvbach91/4IZ268-2021-2022-ZS/blob/master/www/nguv03/cv05x/layouts/screenshots/page-layout-small.png?raw=true) (page-layout na nižším rozlišení)
 - Blog layout wide a narrow je jedna stránka, rozložení se mění podle změny velikosti okna.
-- Výchozí HTML + CSS podklad najdete zde:
+- Výchozí HTML + CSS podklad (připravený HTML a CSS pro vás) najdete zde:
   - https://github.com/nvbach91/4IZ268-2021-2022-ZS/tree/master/www/nguv03/cv05x/layouts
 - Vypracovaný úkol nahrajte na server eso aby stránky byly dostupné přes následující odkazy (doplňte tam svůj xname) + zapište je do k tomu vyhrazeného vlákna v Issues:
   - https://eso.vse.cz/~xname/cv05/task-grid/
