@@ -156,8 +156,8 @@
 - Výchozí HTML + CSS podklad najdete zde:
   - https://github.com/nvbach91/4IZ268-2021-2022-ZS/tree/master/www/nguv03/cv05x/layouts
 - Vypracovaný úkol nahrajte na server eso aby stránky byly dostupné přes následující odkazy (doplňte tam svůj xname) + zapište je do k tomu vyhrazeného vlákna v Issues:
-  - https://eso.vse.cz/~xname/cv05/homework/task-grid.html
-  - https://eso.vse.cz/~xname/cv05/homework/task-page-layout.html
+  - https://eso.vse.cz/~xname/cv05/task-grid/
+  - https://eso.vse.cz/~xname/cv05/task-page-layout/
 - Termín do **21.10.2020 23:59:59**
 
 ## Zadání SP1
