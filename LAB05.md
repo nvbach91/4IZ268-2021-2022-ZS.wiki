@@ -161,7 +161,7 @@
 - Termín do **21.10.2020 23:59:59**
 
 ## Zadání SP1
-- pomalu se začněte věnovat návrhu semestrální práce. termín je do **01.11.2020**
+- pomalu se začněte věnovat návrhu semestrální práce. termín je do **Neděle 31.10.2021 23:59:59**
 - Pokyny viz: https://github.com/nvbach91/4IZ268-2021-2022-ZS/wiki/Pokyny-SP1
 
 
