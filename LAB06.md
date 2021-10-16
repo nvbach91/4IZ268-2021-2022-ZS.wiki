@@ -13,7 +13,7 @@
 ## Retrospekt
 - Body za semester zkontrolovat v Attendance při hlášení docházky, v InSIS se body objeví až na konci semestru
 - Formátování kódu - použijte automatický formátovač `Ctrl+Alt+F` + pluginy
-- Opakování stejné vlastnosti se stejnou hodnotou
+- Opakování stejné vlastnosti se stejnou hodnotou je blbost
 - Názvy tříd, id v angličtině, pojmenovat podle toho, co element obsahuje/je
 - Příliš velká specifičnost se nevyplatí - čím méně specifické tím lépe - ale ne za každou cenu, tj. ne dávat všecho do selektoru `*`
 - Seskupení hodnot v některých vlastnostech: `padding`, `margin`, `border`, ...
