@@ -163,8 +163,8 @@ body {
   - Při hoveru na položku v levém menu se barva tlačítka změní na zelenou - použijte kombinaci transition + :hover
   - Jestli se vám něco nedaří nastylovat, zeptejte se.
 - Vypracovaný úkol nahrajte na server eso aby stránky byly dostupné přes následující odkaz (doplnit xname) + napište odkaz do určeného vlákna v Issues:
-  - https://eso.vse.cz/~xname/cv06/homework/task-dashboard.html
-- Termín do **05.11.2020 23:59:59**
+  - https://eso.vse.cz/~xname/cv07/homework/
+- Termín do **11.11.2020 23:59:59**
 
 
 ## POZOR - pokyny pro odevzdání SP1 
@@ -174,4 +174,3 @@ body {
 ## Příště
 - Konzultace SP1
 - Úvod do JavaScriptu
-- Bootstrap - až na konci semestru
