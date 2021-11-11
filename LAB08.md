@@ -93,8 +93,8 @@ console.log('Ahoj světe');
 ## Domácí úkol
 - Vyřešte úlohy, které jsou uvedené v následujícím souboru:
   - https://github.com/nvbach91/4IZ268-2021-2022-ZS/blob/master/www/nguv03/cv08x/homework.js
-- Vypracovaný JS soubor připojte do HTML stránky s nadpisem "JavaScript is awesome!". Tuto stránku společně s JS souborem nahrajte na server eso a na GitHub přes Pull Request - [Návod](https://github.com/nvbach91/4IZ268-2021-2022-ZS/wiki/Postup-odevzdani-DU-pres-Pull-Request)
-- Termín odevzdání **19.11.2020 23:59:59**
+- Vypracovaný úkol nahrajte na server eso a na GitHub přes Pull Request - [Návod](https://github.com/nvbach91/4IZ268-2021-2022-ZS/wiki/Postup-odevzdani-DU-pres-Pull-Request)
+- Termín odevzdání **18.11.2020 23:59:59**
 
 ## Příště
 - operace nad řetězci (string)
