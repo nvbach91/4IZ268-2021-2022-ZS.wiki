@@ -15,6 +15,7 @@
 - Do `Commit change message` doplňte `<XNAME>-hw08` (`hw09`, `hw10`, atd.)
 - Vyberte možnost `Create a new branch for this commit and start a pull request`
 - Do názvu branch napište `<XNAME>-hw08` (`hw09`, `hw10`, atd.), viz obrázek
+- Do komentáře Pull Requestu napište odkaz k Vašemu úkolu
 
 ![image](https://user-images.githubusercontent.com/44003338/98405729-13c2f500-206d-11eb-80b1-5355689044ba.png)
 
