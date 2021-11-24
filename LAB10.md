@@ -48,11 +48,10 @@
 
 
 ## Domácí úkol
-- Vím že prožíváte těžkou dobou s mraky povinností jako prokrastinace a spaní. Jenže prokrastinovat se dá i v JavaScriptu a snít o HTML+CSS je běžná záležitost v rámci intustry standardu. Takže zde je další domácí úkol, tentokrát můžete získat až 2 body. 
-- Znalosti a dovednosti z předchozích domácích úkolů a z účasti na cvičeních jsou nezbytné ke zvládnutí tohoto úkolu (leda že jste Jedi master). Takže doporučuji, pokud jste neudělali ty staré úkoly, abyste se na ně podívali a vyřešili ještě předtím, než se vrhnete do tohoto úkolu. Na druhou stranu si ale myslím, že tento úkol není až tak časově náročné, jednalo by se o 40-60 řádků kódu. Pokud jste dávali pozor na cvičení, neměli byste mít příliš velký problém.
+- Znalosti a dovednosti z předchozích domácích úkolů a z účasti na cvičeních jsou nezbytné ke zvládnutí tohoto úkolu. Takže doporučuji, pokud jste neudělali ty staré úkoly, abyste je vyřešili ještě předtím, než se vrhnete do tohoto úkolu. Na druhou stranu si ale myslím, že tento úkol není až tak časově náročné, jednalo by se o 40-60 řádků kódu. Pokud jste dávali pozor na cvičení, neměli byste mít příliš velký problém.
 - Zadání: https://github.com/nvbach91/4IZ268-2021-2022-ZS/tree/master/www/nguv03/cv10x/homework
 - Úkol vypracujte a odevzdejte přes Pull Request ([návod](https://github.com/nvbach91/4IZ268-2021-2022-ZS/wiki/Postup-odevzdani-DU-pres-Pull-Request)) a také nahrajte na server eso, aby byl dostupný přes odkaz: https://eso.vse.cz/~xname/cv10/homework (doplňte svůj xname), odkaz mi napište také do Pull Requestu
-- Termín odevzdání: **10.12.2020 23:59:59**
+- Termín odevzdání: **02.12.2020 23:59:59**
 
 ## jQuery
 - https://github.com/4iz268/cviceni/tree/master/09-dom-jquery/
